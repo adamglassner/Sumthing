@@ -1,7 +1,7 @@
-"""Builds Sumthing's icon fonts from Microsoft's Fluent UI System Icons (MIT), the same way WillowWallet does.
+"""Builds SumHawk's icon fonts from Microsoft's Fluent UI System Icons (MIT), the same way WillowWallet does.
 
 Each icon sits at a fixed code point the app uses (mostly the familiar Segoe MDL2 codes).
-Output: src/Sumthing/Assets/Fonts/SumthingIcons-{Regular,Filled}.ttf
+Output: src/SumHawk/Assets/Fonts/SumHawkIcons-{Regular,Filled}.ttf
 
     python tools/make_icon_font.py <path to fluentui-system-icons/fonts>
 """
@@ -57,10 +57,10 @@ def build(src_dir, style, family):
             rec.string = family.replace(' ', '')
         elif rec.nameID in (2, 17):
             rec.string = 'Regular'
-    out = f'src/Sumthing/Assets/Fonts/SumthingIcons-{style}.ttf'
+    out = f'src/SumHawk/Assets/Fonts/SumHawkIcons-{style}.ttf'
     font.save(out)
     print(out, len(chosen), 'icons')
 
 src = sys.argv[1]
-build(src, 'Regular', 'Sumthing Icons')
-build(src, 'Filled', 'Sumthing Icons Filled')
+build(src, 'Regular', 'SumHawk Icons')
+build(src, 'Filled', 'SumHawk Icons Filled')

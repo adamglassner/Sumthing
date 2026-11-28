@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.0 (2026-11-27)
+
+- Sumthing is now **SumHawk**, to match the other Bytehawk Studio "Hawk" apps. Same calculator, new name.
+- Your settings, history, tape, graphs, lists and stored values move over automatically the first time SumHawk opens (from %APPDATA%\Sumthing to %APPDATA%\SumHawk).
+- Installing SumHawk upgrades an existing Sumthing install and replaces its Start menu and desktop shortcuts. The Bytehawk Studio Launcher updates it in place.
+
 ## 2.0.0 (2026-11-17)
 
 A big update: a new look and a graphing calculator.

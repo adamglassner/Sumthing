@@ -1,8 +1,10 @@
-# Sumthing
+# SumHawk
+
+*Called **Sumthing** before version 2.1.0. Same app, new name to match the other Bytehawk Studio Hawk apps; your settings move over automatically.*
 
 A calculator for Windows 10 and 11, by Bytehawk Studio. It does what the Windows calculator does, adds a graphing calculator modelled on the TI-84 and TI-Nspire, a TI-style scientific home screen, statistics, a paper tape, sums you can type in words, a unit and currency converter and a few everyday tools.
 
-**Download:** the latest **Sumthing-x.y.z-Setup.exe** (installer) or **Sumthing-x.y.z-win-x64.zip** (portable) from [Releases](../../releases), or install it from the **Bytehawk Studio Launcher**, which keeps it up to date.
+**Download:** the latest **SumHawk-x.y.z-Setup.exe** (installer) or **SumHawk-x.y.z-win-x64.zip** (portable) from [Releases](../../releases), or install it from the **Bytehawk Studio Launcher**, which keeps it up to date.
 
 ## What's in it
 
@@ -35,9 +37,9 @@ A calculator for Windows 10 and 11, by Bytehawk Studio. It does what the Windows
 
 ## Built with
 
-C# / WPF on .NET 8, published as one self-contained `Sumthing.exe` (no .NET install needed), with an Inno Setup installer. Same setup as [Draftly](https://github.com/adamglassner/draftly). See [BUILD.md](BUILD.md) to build it yourself.
+C# / WPF on .NET 8, published as one self-contained `SumHawk.exe` (no .NET install needed), with an Inno Setup installer. Same setup as [Draftly](https://github.com/adamglassner/draftly). See [BUILD.md](BUILD.md) to build it yourself.
 
-Settings, history, memory, the tape and your Type-a-sum sheet are kept in `%APPDATA%\Sumthing`. Uninstalling leaves them there.
+Settings, history, memory, the tape and your Type-a-sum sheet are kept in `%APPDATA%\SumHawk`. Uninstalling leaves them there.
 
 `mockups/` holds the original design mockup.
 
